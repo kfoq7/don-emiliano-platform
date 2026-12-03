@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: pos
+  datasource:
+    url: jdbc:postgresql://localhost:5341/donemiliano
+    username: donemiliano
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
