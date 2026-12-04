@@ -1,0 +1,203 @@
+[
+  {
+    "id": 1,
+    "name": "1 KG. DE CHICHARRÓN",
+    "description": "Acompañado con camote y sarsa criolla",
+    "category": "PORCIONES",
+    "price": 120,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 2,
+    "name": "1/2 KG. DE CHICHARRÓN",
+    "description": "Acompañado con camote y sarsa criolla",
+    "category": "PORCIONES",
+    "price": 62,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 3,
+    "name": "1/4 KG. DE CHICHARRÓN",
+    "description": "Acompañado con camote y sarsa criolla",
+    "category": "PORCIONES",
+    "price": 35,
+    "image": "/img/CUARTODECHICHARRON.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 4,
+    "name": "1/8 KG. DE CHICHARRÓN",
+    "description": "Acompañado con camote y sarsa criolla",
+    "category": "PORCIONES",
+    "price": 22,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 5,
+    "name": "PORCIÓN DE RELLENO",
+    "description": "Acompañado con camote y sarsa criolla",
+    "category": "PORCIONES",
+    "price": 16,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 6,
+    "name": "PORCIÓN DE CAMOTE",
+    "description": "Porción de Camote",
+    "category": "GUARNICIONES",
+    "price": 8,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 7,
+    "name": "PORCIÓN DE SARSA CRIOLLA",
+    "description": "Porción de Sarsa Criolla",
+    "category": "GUARNICIONES",
+    "price": 5,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 8,
+    "name": "PAN UNIDAD",
+    "description": "Pan Unidad",
+    "category": "GUARNICIONES",
+    "price": 2,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 9,
+    "name": "FRESA CON LECHE",
+    "description": "Jugo de Fresa con Leche",
+    "category": "JUGOS",
+    "price": 16,
+    "options": [
+      {
+        "name": "Preferencia",
+        "values": [
+          "Helado",
+          "Sin Helado",
+          "Bajo en Azúcar",
+          "Normal"
+        ]
+      }
+    ],
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 10,
+    "name": "ESPECIAL",
+    "description": "Jugo Especial",
+    "category": "JUGOS",
+    "price": 13,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 11,
+    "name": "SURTIDO",
+    "description": "Jugo Surtido",
+    "category": "JUGOS",
+    "price": 11,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 12,
+    "name": "PAPAYA",
+    "description": "Jugo de Papaya",
+    "category": "JUGOS",
+    "price": 11,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 13,
+    "name": "PIÑA",
+    "description": "Jugo de Piña",
+    "category": "JUGOS",
+    "price": 11,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": false
+  },
+  {
+    "id": 14,
+    "name": "LIMONADA CON HIERBABUENA",
+    "description": "Limonada con Hierbabuena",
+    "category": "JUGOS",
+    "price": 11,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 15,
+    "name": "FRAPPE DE 12 ONZ",
+    "description": "Sabores: Cafe, Moca, Fresa, Chocolate, Menta, Lucuma",
+    "category": "FRAPPES",
+    "price": 12,
+    "options": [
+      {
+        "name": "Sabor",
+        "values": [
+          "Café",
+          "Moca",
+          "Fresa",
+          "Chocolate",
+          "Menta",
+          "Lúcuma",
+          "Oreo"
+        ]
+      }
+    ],
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 16,
+    "name": "FRAPPE DE 16 ONZ",
+    "description": "Sabores: Cafe, Moca, Fresa, Chocolate, Menta, Lucuma, Oreo",
+    "category": "FRAPPES",
+    "price": 16,
+    "options": [
+      {
+        "name": "Sabor",
+        "values": [
+          "Café",
+          "Moca",
+          "Fresa",
+          "Chocolate",
+          "Menta",
+          "Lúcuma",
+          "Oreo"
+        ]
+      }
+    ],
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  },
+  {
+    "id": 17,
+    "name": "Patasca",
+    "description": "Domingo de Patasca",
+    "category": "CALDOS",
+    "price": 25,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": false
+  },
+  {
+    "id": 18,
+    "name": "Cafe",
+    "description": "Bedida Caliente de Cafe",
+    "category": "BEBIDAS CALIENTES",
+    "price": 6,
+    "image": "/img/don-emiliano-logo.webp",
+    "isStockAvailable": true
+  }
+]
