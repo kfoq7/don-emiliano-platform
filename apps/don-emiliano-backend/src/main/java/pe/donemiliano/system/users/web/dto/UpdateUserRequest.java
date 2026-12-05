@@ -9,5 +9,5 @@ import pe.donemiliano.system.users.domain.Role;
 public record UpdateUserRequest(
         @NotBlank @Size(max = 120) String fullName,
         @NotNull Role role,
-        boolean active) {
+        @NotNull boolean active) {
 }

@@ -3,17 +3,17 @@ package pe.donemiliano.system.users.service;
 import java.util.List;
 import java.util.UUID;
 
-import pe.donemiliano.system.users.web.dto.CreateUserRequest;
-import pe.donemiliano.system.users.web.dto.UpdateUserRequest;
-import pe.donemiliano.system.users.web.dto.UserResponse;
+import pe.donemiliano.system.users.domain.User;
+import pe.donemiliano.system.users.service.command.CreateUserCommand;
+import pe.donemiliano.system.users.service.command.UpdateUserCommand;
 
 public interface UserService {
 
-    UserResponse create(CreateUserRequest request);
+    User create(CreateUserCommand request);
 
-    UserResponse getById(UUID id);
+    User getById(UUID id);
 
-    List<UserResponse> listByBranch(UUID branchId);
+    List<User> listByBranch(UUID branchId);
 
-    UserResponse update(UUID id, UpdateUserRequest request);
+    User update(UUID id, UpdateUserCommand request);
 }

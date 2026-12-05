@@ -16,10 +16,12 @@ import org.springframework.web.bind.annotation.RestController;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
+import pe.donemiliano.system.users.domain.User;
 import pe.donemiliano.system.users.service.UserService;
 import pe.donemiliano.system.users.web.dto.CreateUserRequest;
 import pe.donemiliano.system.users.web.dto.UpdateUserRequest;
 import pe.donemiliano.system.users.web.dto.UserResponse;
+import pe.donemiliano.system.users.web.mapper.UserMapper;
 
 @RestController
 @RequestMapping("/api/users")
@@ -27,26 +29,29 @@ import pe.donemiliano.system.users.web.dto.UserResponse;
 public class UserController {
 
     private final UserService userService;
+    private final UserMapper userMapper;
 
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
-    public UserResponse create(@Valid @RequestBody CreateUserRequest request) {
-        return userService.create(request);
+    public UserResponse create(@Valid @RequestBody CreateUserRequest req) {
+        return userMapper.toResponse(userService.create(userMapper.toCreateCommand(req)));
     }
 
     @GetMapping("/{id}")
     public UserResponse get(@PathVariable UUID id) {
-        return userService.getById(id);
+        return userMapper.toResponse(userService.getById(id));
     }
 
     @GetMapping
     public List<UserResponse> list(@RequestParam UUID branchId) {
-        return userService.listByBranch(branchId);
+        return userMapper.toResponses(userService.listByBranch(branchId));
     }
 
     @PutMapping("/{id}")
-    public UserResponse update(@PathVariable UUID id,
+    public UserResponse update(
+            @PathVariable UUID id,
             @Valid @RequestBody UpdateUserRequest request) {
-        return userService.update(id, request);
+        User user = userService.update(id, userMapper.toUpdateCommnad(request));
+        return userMapper.toResponse(user);
     }
 }

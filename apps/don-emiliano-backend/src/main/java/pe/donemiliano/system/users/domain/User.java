@@ -5,15 +5,21 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;
 import jakarta.persistence.Enumerated;
 import jakarta.persistence.Table;
+import lombok.AccessLevel;
+import lombok.Builder;
 import lombok.Getter;
+import lombok.NoArgsConstructor;
 import lombok.Setter;
-import pe.donemiliano.system.shared.domain.BaseEntity;
+import lombok.ToString;
+import pe.donemiliano.system.shared.domain.BaseScopedEntity;
 
-@Getter
-@Setter
 @Entity
 @Table(name = "users")
-public class User extends BaseEntity {
+@Getter
+@Setter
+@NoArgsConstructor(access = AccessLevel.PROTECTED)
+@ToString(exclude = "passwordHash")
+public class User extends BaseScopedEntity {
 
     @Column(nullable = false, unique = true, length = 50)
     private String username;
@@ -30,4 +36,12 @@ public class User extends BaseEntity {
 
     @Column(nullable = false)
     private boolean active = true;
+
+    @Builder
+    public User(String username, String passwordHash, String fullName, Role role) {
+        this.username = username;
+        this.passwordHash = passwordHash;
+        this.fullName = fullName;
+        this.role = role;
+    }
 }

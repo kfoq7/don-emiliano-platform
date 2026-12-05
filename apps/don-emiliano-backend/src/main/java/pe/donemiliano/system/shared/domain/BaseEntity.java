@@ -23,9 +23,6 @@ public class BaseEntity {
     @Column(columnDefinition = "uuid")
     private UUID id;
 
-    @Column(name = "branch_id", nullable = false)
-    private UUID branchId;
-
     @CreatedDate
     @Column(name = "create_at", nullable = false, updatable = false)
     private Instant createAt;
