@@ -21,5 +21,6 @@ CREATE TABLE users (
 
 CREATE INDEX idx_users_branch_id ON users (branch_id);
 
+-- initial branch for development (fixed UUID so it is easy to reference)
 INSERT INTO branches (id, name)
 VALUES ('00000000-0000-0000-0000-000000000001', 'Don Emiliano - Main');

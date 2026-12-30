@@ -8,5 +8,5 @@ import org.springframework.stereotype.Repository;
 import pe.donemiliano.system.branches.domain.Branch;
 
 @Repository
-public interface BranchRepository extends JpaRepository<Branc, UUID> {
+public interface BranchRepository extends JpaRepository<Branch, UUID> {
 }
